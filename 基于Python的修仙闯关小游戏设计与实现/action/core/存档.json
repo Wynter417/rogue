@@ -1,0 +1,35 @@
+{
+  "save_time": 1797844088.987862,
+  "player": {
+    "realm": 7,
+    "sub": 8,
+    "cultivation": 28853.15551441472,
+    "lingshi": 17611,
+    "hp": 1.0,
+    "mp": 1.0,
+    "bag": {
+      "ningshen": 13,
+      "dun": 2,
+      "yun": 2,
+      "huiqi": 14,
+      "feng": 2,
+      "jia": 2,
+      "jian": 9,
+      "zhu": 1,
+      "xue": 1
+    },
+    "equipped": {
+      "weapon": "jian",
+      "armor": "dun",
+      "accessory": null,
+      "boots": "yun"
+    },
+    "weapon_star": {},
+    "breakthrough_buff": false,
+    "records": {
+      "max_layer": 14,
+      "kills": 94,
+      "breakthroughs": 7
+    }
+  }
+}
